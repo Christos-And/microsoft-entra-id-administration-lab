@@ -1,2 +1,50 @@
-# microsoft-entra-id-administration-lab
-Hands-on Microsoft Entra ID P2 lab focused on cloud identity, access management and security.
+# Microsoft Entra ID Administration Lab
+
+## Project Overview
+
+A hands-on cloud identity and access management lab designed to develop practical Microsoft Entra ID administration and security skills using a real organizational tenant.
+
+This project complements my Windows Server Active Directory home lab and supports my preparation for the Microsoft Applied Skills APL-0501 credential.
+
+## Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Identity platform | Microsoft Entra ID |
+| Tenant | Independent cloud tenant |
+| Subscription | Microsoft Entra ID Premium P2 |
+| Administrative role | Global Administrator |
+| Trial licenses | 25 |
+| Management tools | Microsoft Entra and Microsoft 365 Admin Centers |
+
+## Completed Tasks
+
+- Created an independent Microsoft Entra tenant.
+- Activated Microsoft Entra ID P2 trial licensing.
+- Configured subscription renewal settings to prevent unwanted charges.
+- Verified Global Administrator permissions.
+- Assigned and verified a P2 license for the administrator account.
+
+## Practical Training Roadmap
+
+- [x] Tenant setup and administration
+- [x] Subscription and license management
+- [ ] User administration
+- [ ] Group administration
+- [ ] Guest user management
+- [ ] Bulk user creation using CSV
+- [ ] Password Protection
+- [ ] Self-service password reset (SSPR)
+- [ ] Multifactor authentication (MFA)
+- [ ] Conditional Access
+- [ ] Identity security and audit logs
+
+## Security and Privacy
+
+All practical exercises are performed in a dedicated training tenant. Sensitive identifiers, personal information and billing details are redacted from published screenshots.
+
+## Project Status
+
+In progress — December 2026.
+
+Documentation will be updated as additional practical exercises are completed.
