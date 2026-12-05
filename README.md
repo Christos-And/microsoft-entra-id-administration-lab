@@ -29,7 +29,7 @@ This project complements my Windows Server Active Directory home lab and support
 
 - [x] Tenant setup and administration
 - [x] Subscription and license management
-- [ ] User administration
+- [x] User administration
 - [ ] Group administration
 - [ ] Guest user management
 - [ ] Bulk user creation using CSV
