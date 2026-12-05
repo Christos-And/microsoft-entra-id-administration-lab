@@ -53,6 +53,46 @@ This project complements my Windows Server Active Directory home lab and support
 
 ![License Assignment](screenshots/03-p2-license-assignment.png)
 
+## Practical Evidence
+
+### 1. Internal User Creation
+
+![User creation](../screenshots/04-user-creation.png)
+
+### 2. Employee Property Management
+
+![Updated user properties](../screenshots/05-user-properties-updated.png)
+
+### 3. Direct License Assignment
+
+![P2 license assignment](../screenshots/06-direct-license-assignment.png)
+
+### 4. Administrative Password Reset
+
+![Password reset](../screenshots/07-password-reset.png)
+
+### 5. Account Suspension and Access Restoration
+
+**Account disabled:**
+
+![Account disabled](../screenshots/08-account-disabled.png)
+
+**Sign-in sessions revoked:**
+
+![Sessions revoked](../screenshots/09-sessions-revoked.png)
+
+**Account restored:**
+
+![Account restored](../screenshots/10-account-restored.png)
+
+### 6. B2B Guest Collaboration
+
+![Guest invitation accepted](../screenshots/11-guest-invitation-accepted.png)
+
+### 7. Bulk User Creation Using CSV
+
+![Bulk user creation results](../screenshots/12-bulk-user-creation.png)
+
 ## Security and Privacy
 
 All practical exercises are performed in a dedicated training tenant. Sensitive identifiers, personal information and billing details are redacted from published screenshots.
