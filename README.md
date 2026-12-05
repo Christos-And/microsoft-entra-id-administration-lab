@@ -39,6 +39,20 @@ This project complements my Windows Server Active Directory home lab and support
 - [ ] Conditional Access
 - [ ] Identity security and audit logs
 
+## Lab Configuration Evidence
+
+### 1. Microsoft Entra Tenant and Administrator Verification
+
+![Entra Tenant Dashboard](screenshots/01-entra-tenant-dashboard.png)
+
+### 2. P2 Subscription and Renewal Management
+
+![Subscription Configuration](screenshots/02-p2-trial-renewal-disabled.png)
+
+### 3. P2 License Assignment
+
+![License Assignment](screenshots/03-p2-license-assignment.png)
+
 ## Security and Privacy
 
 All practical exercises are performed in a dedicated training tenant. Sensitive identifiers, personal information and billing details are redacted from published screenshots.
