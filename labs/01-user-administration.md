@@ -53,6 +53,46 @@ The three bulk-imported employees remain unlicensed intentionally in preparation
 - Windows Notepad
 - CSV files
 
+## Practical Evidence
+
+### 1. Internal User Creation
+
+![User creation](04-user-creation.png)
+
+### 2. Employee Property Management
+
+![Updated user properties](05-user-properties-updated.png)
+
+### 3. Direct License Assignment
+
+![P2 license assignment](06-direct-license-assignment.png)
+
+### 4. Administrative Password Reset
+
+![Password reset](07-password-reset.png)
+
+### 5. Account Suspension and Access Restoration
+
+**Account disabled:**
+
+![Account disabled](08-account-disabled.png)
+
+**Sign-in sessions revoked:**
+
+![Sessions revoked](09-sessions-revoked.png)
+
+**Account restored:**
+
+![Account restored](10-account-restored.png)
+
+### 6. B2B Guest Collaboration
+
+![Guest invitation accepted](11-guest-invitation-accepted.png)
+
+### 7. Bulk User Creation Using CSV
+
+![Bulk user creation results](12-bulk-user-creation.png)
+
 ## Security and Privacy
 
 All exercises were performed using a dedicated training tenant and simulated employee accounts. Sensitive identifiers, email addresses and passwords are excluded from public documentation.
