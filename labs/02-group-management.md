@@ -75,6 +75,52 @@ This exercise demonstrated how group membership can simplify license allocation 
 - Dynamic Membership Rule Builder
 - Dynamic Membership Rule Validation
 
+## Practical Evidence
+
+### 1. Security Group Configuration
+
+![Security group overview](13-security-group-overview.png)
+
+### 2. Assigned Group Membership
+
+![Assigned group members](14-assigned-group-members.png)
+
+### 3. Group Ownership
+
+![Group owner](15-group-owner.png)
+
+### 4. Dynamic Membership Configuration
+
+**Membership rule:**
+
+![Dynamic membership rule](16-dynamic-membership-rule.png)
+
+**Rule validation:**
+
+![Dynamic rule validation](17-dynamic-rule-validation.png)
+
+**Automatically assigned members:**
+
+![Dynamic group members](18-dynamic-group-members.png)
+
+### 5. Group-Based Licensing
+
+![Group license assignment](19-group-license-assignment.png)
+
+### 6. Inherited License Verification
+
+![Inherited license](20-inherited-license.png)
+
+### 7. Automatic License Removal
+
+**Group membership removal:**
+
+![Group member removed](21-group-member-removed.png)
+
+**Verification of automatic license removal:**
+
+![Automatic license removal](22-automatic-license-removal.png)
+
 ## Security and Privacy
 
 All exercises were performed within a dedicated training tenant using simulated employees. Sensitive identifiers and account information are excluded from published evidence.
