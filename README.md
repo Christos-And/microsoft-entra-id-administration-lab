@@ -39,6 +39,12 @@ This project complements my Windows Server Active Directory home lab and support
 - [ ] Conditional Access
 - [ ] Identity security and audit logs
 
+## Practical Labs
+
+| Lab | Topic | Status |
+|---|---|---|
+| 01 | [User Administration](labs/01-user-administration.md) | Completed |
+
 ## Lab Configuration Evidence
 
 ### 1. Microsoft Entra Tenant and Administrator Verification
