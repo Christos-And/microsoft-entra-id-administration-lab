@@ -66,6 +66,50 @@ Full authentication method enrollment and end-to-end self-service password recov
 - Managing password recovery notifications.
 - Verifying the employee sign-in and security registration experience.
 
+## Practical Evidence
+
+### 1. Password Protection and Smart Lockout
+
+![Password protection](23-password-protection.png)
+
+### 2. Group-Based SSPR Configuration
+
+![SSPR selected group](24-sspr-selected-group.png)
+
+### 3. Authentication Method Requirements
+
+**Two-method password recovery requirement:**
+
+![SSPR authentication requirements](25-sspr-two-methods.png)
+
+**Authentication methods policy:**
+
+![Authentication methods policy](26-authentication-methods-policy.png)
+
+**Email OTP configuration:**
+
+![Email OTP policy](27-email-otp-policy.png)
+
+### 4. Security Information Registration
+
+![SSPR registration settings](28-sspr-registration.png)
+
+### 5. Password Reset Notifications
+
+![SSPR notifications](29-sspr-notifications.png)
+
+### 6. Practical Employee Sign-in Verification
+
+**Mandatory password change:**
+
+![Required password change](30-required-password-change.png)
+
+**Two-method security registration prompt:**
+
+![Security registration prompt](31-security-registration-prompt.png)
+
+The mandatory password change and security registration prompts were verified successfully. Full authentication method enrollment and end-to-end self-service password recovery were not performed.
+
 ## Security and Privacy
 
 All configurations were performed within a dedicated training tenant. Existing administrator authentication methods were preserved. Sensitive account identifiers, passwords and custom banned password entries are excluded from published screenshots.
