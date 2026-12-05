@@ -30,7 +30,7 @@ This project complements my Windows Server Active Directory home lab and support
 - [x] Tenant setup and administration
 - [x] Subscription and license management
 - [x] User administration
-- [ ] Group administration
+- [x] Group administration
 - [ ] Guest user management
 - [ ] Bulk user creation using CSV
 - [ ] Password Protection
@@ -44,6 +44,7 @@ This project complements my Windows Server Active Directory home lab and support
 | Lab | Topic | Status |
 |---|---|---|
 | 01 | [User Administration](labs/01-user-administration.md) | Completed |
+| 02 | [Group Management](labs/02-group-management.md) | Completed |
 
 ## Lab Configuration Evidence
 
