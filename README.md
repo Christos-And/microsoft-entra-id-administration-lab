@@ -31,10 +31,10 @@ This project complements my Windows Server Active Directory home lab and support
 - [x] Subscription and license management
 - [x] User administration
 - [x] Group administration
-- [ ] Guest user management
-- [ ] Bulk user creation using CSV
-- [ ] Password Protection
-- [ ] Self-service password reset (SSPR)
+- [x] Guest user management
+- [x] Bulk user creation using CSV
+- [x] Password Protection
+- [x] Self-service password reset (SSPR)
 - [ ] Multifactor authentication (MFA)
 - [ ] Conditional Access
 - [ ] Identity security and audit logs
@@ -45,6 +45,7 @@ This project complements my Windows Server Active Directory home lab and support
 |---|---|---|
 | 01 | [User Administration](labs/01-user-administration.md) | Completed |
 | 02 | [Group Management](labs/02-group-management.md) | Completed |
+| 03 | [Password Protection & SSPR](labs/03-password-protection-sspr.md) | Configured - Partial Testing |
 
 ## Lab Configuration Evidence
 
