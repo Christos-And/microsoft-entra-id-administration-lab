@@ -36,7 +36,7 @@ This project complements my Windows Server Active Directory home lab and support
 - [x] Password Protection
 - [x] Self-service password reset (SSPR)
 - [x] Multifactor authentication (MFA)
-- [ ] Conditional Access
+- [x] Conditional Access
 - [ ] Identity security and audit logs
 
 ## Practical Labs
@@ -47,6 +47,7 @@ This project complements my Windows Server Active Directory home lab and support
 | 02 | [Group Management](labs/02-group-management.md) | Completed |
 | 03 | [Password Protection & SSPR](labs/03-password-protection-sspr.md) | Configured - Partial Testing |
 | 04 | [MFA Administration](labs/04-mfa-administration.md) | Administration Completed |
+| 05 | [Conditional Access](labs/05-conditional-access.md) | Configuration and Simulation Completed |
 
 ## Lab Configuration Evidence
 
