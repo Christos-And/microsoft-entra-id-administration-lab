@@ -85,6 +85,46 @@ The report demonstrated that enabling an authentication policy does not automati
 - Reviewing authentication registration reports.
 - Distinguishing authentication policy configuration from user registration and capability.
 
+## Practical Evidence
+
+### 1. Microsoft Authenticator Policy
+
+![Microsoft Authenticator policy](32-microsoft-authenticator-policy.png)
+
+### 2. Group-Based Authentication Method Targeting
+
+**SMS group targeting:**
+
+![SMS group targeting](33-sms-group-targeting.png)
+
+**Saved authentication policies:**
+
+![Authentication policies overview](34-authentication-policies-overview.png)
+
+### 3. Per-User MFA Administration
+
+![Per-user MFA](35-per-user-mfa.png)
+
+### 4. Authentication Recovery and Session Revocation
+
+![MFA recovery actions](36-mfa-recovery-actions.png)
+
+### 5. Temporary Access Pass
+
+**TAP configuration:**
+
+![Temporary Access Pass configuration](37-temporary-access-pass-configuration.png)
+
+**Successful TAP creation:**
+
+![Temporary Access Pass created](38-temporary-access-pass-created.png)
+
+The unused Temporary Access Pass was subsequently deleted for security purposes.
+
+### 6. Authentication Registration Audit
+
+![Authentication registration report](39-authentication-registration-report.png)
+
 ## Security and Privacy
 
 All exercises were performed within a dedicated training tenant. Administrator authentication methods were preserved. Temporary credentials, personal information and sensitive identifiers are excluded from published evidence.
