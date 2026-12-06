@@ -99,6 +99,86 @@ The Policy impact report contained no sign-in data at the time of review.
 - Reviewing policy impact reports.
 - Troubleshooting portal display inconsistencies.
 
+## Practical Evidence
+
+### 1. Group-Based MFA Policy
+
+**Group assignment:**
+
+![Group MFA policy](40-group-mfa-policy.png)
+
+**Administrator exclusion:**
+
+![Administrator exclusion](41-administrator-exclusion.png)
+
+**MFA grant control:**
+
+![MFA grant control](42-mfa-grant-control.png)
+
+**Successfully created policy:**
+
+![MFA policy created](43-mfa-policy-created.png)
+
+### 2. Named Location Configuration
+
+![Named location](44-named-location.png)
+
+### 3. Location-Based Access Restrictions
+
+**Blocking policy configuration:**
+
+![Location block policy](45-location-block-policy.png)
+
+**Named location exclusion:**
+
+![Location exclusion](46-location-exclusion.png)
+
+**Condition verification:**
+
+![Location condition verified](47-location-condition-verified.png)
+
+### 4. Device Platform Conditions
+
+![Windows policy](48-windows-policy.png)
+
+### 5. Existing Policy Modification
+
+![Windows and Android policy](49-windows-android-policy.png)
+
+### 6. What If Simulation Testing
+
+#### Scenario 1 — IT employee, Cyprus, Windows
+
+![Applicable policies](50-what-if-cyprus-windows-applies.png)
+
+![Excluded policies](51-what-if-cyprus-windows-excluded.png)
+
+#### Scenario 2 — IT employee, Cyprus, macOS
+
+![Applicable policies](52-what-if-cyprus-macos-applies.png)
+
+![Excluded policies](53-what-if-cyprus-macos-excluded.png)
+
+#### Scenario 3 — IT employee, Germany, Windows
+
+![Applicable policies](54-what-if-germany-windows-applies.png)
+
+#### Scenario 4 — Employee outside the IT group
+
+![Non-IT employee exclusion](55-what-if-non-it-excluded.png)
+
+#### Scenario 5 — Administrator non-applicability
+
+![Administrator exclusion results](56-what-if-admin-excluded.png)
+
+All five simulations returned the expected policy applicability results.
+
+### 7. Policy Impact Monitoring
+
+![Policy impact report](57-policy-impact.png)
+
+The report contained no sign-in data at the time of review. All Conditional Access policies remained in Report-only mode throughout testing.
+
 ## Security and Privacy
 
 All exercises were performed within a dedicated training tenant. Security Defaults remained enabled, and all Conditional Access policies remained in Report-only mode.
